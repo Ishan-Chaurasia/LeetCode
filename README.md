@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0062-unique-paths) |
 | [0204-count-primes](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0263-ugly-number) |
 | [0507-perfect-number](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0507-perfect-number) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0072-edit-distance) |
 | [0509-fibonacci-number](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0509-fibonacci-number) |
 | [0650-2-keys-keyboard](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0650-2-keys-keyboard) |
@@ -240,4 +242,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2076-process-restricted-friend-requests) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->

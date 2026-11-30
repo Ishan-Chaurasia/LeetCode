@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0027-remove-element) |
+| [0198-house-robber](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0219-contains-duplicate-ii) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0072-edit-distance) |
+| [0198-house-robber](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0509-fibonacci-number) |
 | [0650-2-keys-keyboard](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0650-2-keys-keyboard) |
 | [0746-min-cost-climbing-stairs](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0746-min-cost-climbing-stairs) |

@@ -15,9 +15,24 @@ public:
 
         return dp[i] = max(arr[i] + fTD(arr,i+2), 0 + fTD(arr,i+1));
     }
-    int rob(vector<int>& nums) {
+
+    int fBU(vector<int>& arr) {
+        int n = arr.size();
+        if(n==1) return arr[0];
         dp.clear();
-        dp.resize(nums.size(), -1);
-        return fTD(nums, 0);
+        dp.resize(n);
+        dp[n-1] = arr[n-1];
+        dp[n-2] = max(arr[n-1], arr[n-2]);
+        for(int i=n-3; i>=0; i--) {
+            dp[i] = max(arr[i] + dp[i+2], 0 + dp[i+1]);
+        }
+        return dp[0];
+    }
+
+    // BOTTOM UP - TABULATION
+    int rob(vector<int>& nums) {
+        // dp.clear();
+        // dp.resize(nums.size(), -1);
+        return fBU(nums);
     }
 };

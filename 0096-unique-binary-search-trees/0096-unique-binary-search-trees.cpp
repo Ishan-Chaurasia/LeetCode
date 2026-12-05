@@ -7,6 +7,7 @@ public:
         if(dp[n] != -1) return dp[n];
         int sum = 0;
         for(int k=1; k<=n; k++) {
+            // k -> potential root
             sum += f(k-1) * f(n-k);
         }
         return dp[n] = sum;
@@ -14,7 +15,18 @@ public:
 
     int numTrees(int n) {
         dp.clear();
-        dp.resize(30, -1);
-        return f(n);
+        dp.resize(30, 0);
+        dp[0] = dp[1] = 1;
+        dp[2] = 2;
+
+        for(int i=3; i<=n; i++) {
+            // f(i)
+            for(int k=1; k<=i; k++) {
+                // k -> potential root
+                dp[i] += dp[k-1] * dp[i-k];
+            }
+        }
+
+        return dp[n];
     }
 };

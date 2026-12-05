@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0062-unique-paths) |
+| [0096-unique-binary-search-trees](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0204-count-primes](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0263-ugly-number) |
 | [0507-perfect-number](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0507-perfect-number) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0072-edit-distance) |
+| [0096-unique-binary-search-trees](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0198-house-robber](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0509-fibonacci-number) |
@@ -269,4 +271,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0322-coin-change) |
+## Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0096-unique-binary-search-trees) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0096-unique-binary-search-trees) |
+## Binary Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0096-unique-binary-search-trees) |
 <!---LeetCode Topics End-->

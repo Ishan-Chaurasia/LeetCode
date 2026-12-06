@@ -166,10 +166,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
 | [0072-edit-distance](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0072-edit-distance) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Linked List
 |  |
 | ------- |

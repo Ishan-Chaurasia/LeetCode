@@ -1,11 +1,9 @@
 class Solution {
 public:
     string replaceDigits(string s) {
-        int j = 1;
-       for(int i=0; i<s.size(); i = i + 2) {
-            s[j] = s[i] + s[j] - '0';
-            j += 2;
-       } 
+       for(int i=1; i<s.size(); i = i + 2) {
+            s[i] = s[i-1] + s[i] - '0';
+       }
        return s;
     }
 };

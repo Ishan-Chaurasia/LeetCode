@@ -191,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0072-edit-distance](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0072-edit-distance) |
+| [1844-replace-all-digits-with-characters](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Linked List

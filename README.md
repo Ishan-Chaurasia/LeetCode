@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2521-distinct-prime-factors-of-product-of-array) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1155-number-of-dice-rolls-with-target-sum](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1155-number-of-dice-rolls-with-target-sum) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Hash Table
 |  |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0064-minimum-path-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2614-prime-in-diagonal](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2614-prime-in-diagonal) |
 ## Number Theory
 |  |

@@ -23,7 +23,7 @@ public:
         for(int i=s1.size()-1; i>=0; i--) {
             for(int j=s2.size()-1; j>=0; j--) {
                 if(s1[i] == s2[j])  {
-                    dp[i][j] = f(s1,s2,i+1,j+1);
+                    dp[i][j] = dp[i+1][j+1];
                 }
                 else {
                     dp[i][j] = min({1 + dp[i+1][j+1], 1 + dp[i][j+1], 1 + dp[i+1][j]});

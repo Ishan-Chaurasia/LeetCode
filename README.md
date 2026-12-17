@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0322-coin-change](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0322-coin-change) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0741-cherry-pickup](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0741-cherry-pickup) |
 | [0746-min-cost-climbing-stairs](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0881-boats-to-save-people](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0881-boats-to-save-people) |
 | [1004-max-consecutive-ones-iii](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0509-fibonacci-number) |
 | [0650-2-keys-keyboard](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0650-2-keys-keyboard) |
 | [0688-knight-probability-in-chessboard](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0688-knight-probability-in-chessboard) |
+| [0741-cherry-pickup](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0741-cherry-pickup) |
 | [0746-min-cost-climbing-stairs](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [1155-number-of-dice-rolls-with-target-sum](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1155-number-of-dice-rolls-with-target-sum) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0064-minimum-path-sum) |
+| [0741-cherry-pickup](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0741-cherry-pickup) |
 | [1260-shift-2d-grid](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1260-shift-2d-grid) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2614-prime-in-diagonal](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2614-prime-in-diagonal) |

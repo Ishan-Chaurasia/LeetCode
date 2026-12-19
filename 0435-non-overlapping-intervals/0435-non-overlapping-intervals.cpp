@@ -1,5 +1,5 @@
     bool cmp(vector<int> &a, vector<int> &b) {
-    return a[1] < b[1]; // on the basis of end time or end index sorting
+    return a[0] < b[0]; // on the basis of end time or end index sorting
 }
 class Solution {
 public:
@@ -11,6 +11,7 @@ public:
         for(int i=1; i<n; i++) {
             if(intervals[i][0] < LastEndTime) {
                 ans++;
+                LastEndTime = min(LastEndTime, intervals[i][1]);
             }
             else {
                 LastEndTime = intervals[i][1];

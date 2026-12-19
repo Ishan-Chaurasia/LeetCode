@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0322-coin-change](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0435-non-overlapping-intervals) |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0741-cherry-pickup](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0741-cherry-pickup) |
 | [0746-min-cost-climbing-stairs](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0435-non-overlapping-intervals](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0435-non-overlapping-intervals) |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0781-rabbits-in-forest](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0781-rabbits-in-forest) |
 | [0881-boats-to-save-people](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0881-boats-to-save-people) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0056-merge-intervals) |
 | [0148-sort-list](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0148-sort-list) |
 | [0435-non-overlapping-intervals](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0435-non-overlapping-intervals) |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0881-boats-to-save-people](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0881-boats-to-save-people) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1005-maximize-sum-of-array-after-k-negations) |

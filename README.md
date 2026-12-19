@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1710-maximum-units-on-a-truck](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
+| [2182-construct-string-with-repeat-limit](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2182-construct-string-with-repeat-limit) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0219-contains-duplicate-ii](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0219-contains-duplicate-ii) |
+| [2182-construct-string-with-repeat-limit](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2182-construct-string-with-repeat-limit) |
 | [2295-replace-elements-in-an-array](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -228,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2182-construct-string-with-repeat-limit](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2182-construct-string-with-repeat-limit) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -278,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0023-merge-k-sorted-lists) |
+| [2182-construct-string-with-repeat-limit](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2182-construct-string-with-repeat-limit) |
 ## Merge Sort
 |  |
 | ------- |
@@ -356,4 +360,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Counting
+|  |
+| ------- |
+| [2182-construct-string-with-repeat-limit](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2182-construct-string-with-repeat-limit) |
 <!---LeetCode Topics End-->

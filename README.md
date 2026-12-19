@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0027-remove-element) |
+| [0056-merge-intervals](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0056-merge-intervals) |
 | [0148-sort-list](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0148-sort-list) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0881-boats-to-save-people](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0881-boats-to-save-people) |
@@ -368,4 +370,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2182-construct-string-with-repeat-limit](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/2182-construct-string-with-repeat-limit) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->

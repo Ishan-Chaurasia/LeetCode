@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0027-remove-element) |
 | [0037-sudoku-solver](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0051-n-queens) |
 | [0056-merge-intervals](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0056-merge-intervals) |
@@ -393,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/Ishan-Chaurasia/LeetCode/tree/master/0051-n-queens) |
 ## Algorithm X
